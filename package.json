@@ -1,0 +1,12 @@
+{
+  "name": "akamhiwa-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node press/build.mjs"
+  },
+  "devDependencies": {
+    "harfbuzzjs": "^1.6.4",
+    "simple-icons": "^16.42.0"
+  }
+}
