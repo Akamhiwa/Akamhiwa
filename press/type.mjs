@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import * as hb from 'harfbuzzjs'
 
-const fontFile = readFileSync(new URL('./fonts/Kufam.ttf', import.meta.url))
+const fontFile = readFileSync(new URL('./fonts/JetBrainsMono.ttf', import.meta.url))
 const face = new hb.Face(new hb.Blob(fontFile))
 const fontsByWeight = new Map()
 
@@ -21,7 +21,7 @@ const shapeLine = (text, weight) => {
   hb.shape(fontAtWeight(weight), buffer)
   const positions = buffer.getGlyphPositions()
   return buffer.getGlyphInfos().map(({ codepoint }, index) => {
-    if (codepoint === 0) throw new Error(`Kufam has no glyph for part of "${text}"`)
+    if (codepoint === 0) throw new Error(`JetBrains Mono has no glyph for part of "${text}"`)
     return { glyphId: codepoint, ...positions[index] }
   })
 }

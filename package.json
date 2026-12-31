@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node press/build.mjs"
+    "build": "node press/build.mjs",
+    "stats": "node press/stats.mjs"
   },
   "devDependencies": {
     "harfbuzzjs": "^1.6.4",
