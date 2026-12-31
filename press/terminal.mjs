@@ -35,7 +35,7 @@ const identity = (typesetter, stats) => {
     prompt(typesetter, 'whoami'),
     typesetter.set('Akam Hiwa', { y: 34, size: 26, weight: 800 }),
     typesetter.set('front-end dev @ ovanya, erbil', { y: 57, size: 14 }),
-    typesetter.set('powered by kurdish tea and typescript', { y: 77, size: 14, tone: 'muted' }),
+    typesetter.set('built different, typed strictly', { y: 77, size: 14, tone: 'muted' }),
     ...figures.map(([value, label], index) =>
       at((index % 2) * 172, 112 + Math.floor(index / 2) * 44, typesetter.set(value, { size: 20, weight: 800, tone: 'good' }) + typesetter.set(label, { y: 17, size: 12.5, tone: 'muted' })),
     ),
