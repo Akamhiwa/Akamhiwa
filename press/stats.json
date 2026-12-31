@@ -1,18 +1,18 @@
 {
-  "commits": 3584,
-  "lastYear": 2762,
+  "commits": 3587,
+  "lastYear": 2764,
   "longestStreak": 40,
   "bestDay": 141,
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "percent": 82
+      "percent": 82.2
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percent": 6.9
+      "percent": 6.7
     },
     {
       "name": "HTML",
